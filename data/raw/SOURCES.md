@@ -1,0 +1,1 @@
+- `soil_crop_rec/`: `Cat data all pub.xlsx` (sheet: `Crop adv cat pune`) - Soil Nutrient Dataset for Crop Advice (Mendeley Data, DOI: `10.17632/6n3jjhncbp.1`, derived from Indian Soil Health Cards), downloaded 2026-12-25.
