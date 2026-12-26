@@ -1,1 +1,6 @@
-- `soil_crop_rec/`: `Cat data all pub.xlsx` (sheet: `Crop adv cat pune`) - Soil Nutrient Dataset for Crop Advice (Mendeley Data, DOI: `10.17632/6n3jjhncbp.1`, derived from Indian Soil Health Cards), downloaded 2026-12-25.
+- `soil_crop_rec/`: `Cat data all pub.xlsx` (sheet: `Crop adv cat pune`) — Soil Nutrient Dataset for Crop Advice (Mendeley Data, DOI: `10.17632/6n3jjhncbp.1`, derived from Indian Soil Health Cards), downloaded 2026-12-25.
+- `des_apy/`: `apy_query_report.xls` — Directorate of Economics & Statistics (DES), Ministry of Agriculture & Farmers Welfare, District-wise Area, Production and Yield (APY) report (`1997-1998` to `2022-2023`, HTML table export).
+- `imd_rainfall/rain/`: `1997.grd` to `2024.grd` — India Meteorological Department (IMD) High Spatial Resolution (`0.25° x 0.25°`) Daily Gridded Rainfall Data over India (`129 x 135` float32 binary grid, nodata `-999.0`).
+- `faostat/`:
+  - `faostat_qcl_india_1997_2024.csv` — FAOSTAT Crops and Livestock Products (`QCL`) for India (`1997-2024`, 87 crops: area harvested, production, yield).
+  - `faostat_rfn_india_1997_2024.csv` — FAOSTAT Fertilizers by Nutrient (`RFN`) for India (`1997-2024`, N, P2O5, K2O agricultural use & kg/ha intensity).
