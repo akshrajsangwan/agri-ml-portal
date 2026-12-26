@@ -2,7 +2,7 @@
 
 End-to-end Indian agriculture machine learning project covering soil-based crop recommendation, district crop yield prediction, All-India monthly rainfall forecasting, and national fertilizer (NPK) balance analysis.
 
-All data preparation, exploratory analysis, cross-validation, hyperparameter tuning, and holdout evaluation live in five reproducible Jupyter notebooks structured around the *Hands-On Machine Learning* (Chapter 2) workflow:
+All data preparation, exploratory analysis, cross-validation, hyperparameter tuning, and holdout evaluation live in five reproducible Jupyter notebooks following a consistent end-to-end pipeline:
 
 `load -> inspect -> standardize -> temporal split -> leakage checks -> train-only EDA -> Pipeline + ColumnTransformer -> CV shortlist -> fine-tune -> error analysis -> holdout evaluation -> save artifacts`
 
