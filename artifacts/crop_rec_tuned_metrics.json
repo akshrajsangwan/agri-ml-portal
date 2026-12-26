@@ -1,0 +1,16 @@
+{
+  "model": "Tuned LogisticRegression (log1p OC/N + GridSearchCV neg_log_loss)",
+  "best_params": {
+    "model__C": 2.0,
+    "model__class_weight": null
+  },
+  "train_rows": 1322,
+  "unique_train_soil_profiles": 126,
+  "cv_accuracy": 0.1808,
+  "cv_macro_f1": 0.153,
+  "cv_top3_accuracy": 0.5582,
+  "test_accuracy": 0.1662,
+  "test_macro_f1": 0.132,
+  "test_top3_accuracy": 0.5227,
+  "test_top5_accuracy": 0.8097
+}
