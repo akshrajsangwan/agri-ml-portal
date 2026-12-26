@@ -1,0 +1,15 @@
+{
+  "selected_model": "Tuned Ridge",
+  "best_params": {
+    "model__alpha": 0.1
+  },
+  "train_rows": 264,
+  "holdout_rows": 60,
+  "climatology_cv_rmse_mm": 24.581,
+  "ridge_cv_rmse_mm": 25.437,
+  "rf_cv_rmse_mm": 29.411,
+  "climatology_holdout_rmse_mm": 25.417,
+  "selected_holdout_rmse_mm": 26.028,
+  "selected_holdout_mae_mm": 18.346,
+  "selected_holdout_r2": 0.9279
+}
