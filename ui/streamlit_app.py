@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Agri ML Portal", layout="wide")
+st.set_page_config(page_title="Agri-ML Portal", layout="wide")
 
 project_dir = Path(__file__).resolve().parent.parent
 artifacts_dir = project_dir / "artifacts"
@@ -37,7 +37,7 @@ def check_fertilizer_balance(n_kg_ha: float, p2o5_kg_ha: float, k2o_kg_ha: float
     return status, f"{n_ratio:.2f} : {p_ratio:.2f} : 1.00", advisory
 
 
-st.title("Agri ML Portal")
+st.title("Agri-ML Portal")
 st.caption("Soil crop recommendation, district yield prediction, rainfall forecast, and NPK balance advisory.")
 
 tab1, tab2, tab3, tab4 = st.tabs([

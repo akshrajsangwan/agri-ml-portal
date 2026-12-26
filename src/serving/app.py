@@ -35,7 +35,7 @@ for key, filename in MODEL_FILES.items():
         loaded_models[key] = joblib.load(model_path)
 
 app = FastAPI(
-    title="Agri ML Portal API",
+    title="Agri-ML Portal API",
     version="1.0.0",
     description="REST API serving the trained scikit-learn pipelines from notebooks 01-05.",
 )

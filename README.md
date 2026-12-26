@@ -1,4 +1,4 @@
-# agri-ml-portal
+# Agri-ML Portal
 
 End-to-end Indian agriculture machine learning project covering soil-based crop recommendation, district crop yield prediction, All-India monthly rainfall forecasting, and national fertilizer (NPK) balance analysis.
 
