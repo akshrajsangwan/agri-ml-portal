@@ -1,0 +1,16 @@
+{
+  "selected_model": "Tuned Ridge (log1p target, state OHE + lag1)",
+  "best_params": {
+    "model__alpha": 100.0
+  },
+  "train_rows": 14066,
+  "holdout_rows": 2160,
+  "ridge_cv_rmsle": 0.6391,
+  "rf_cv_rmsle": 0.6143,
+  "naive_holdout_rmsle": 0.8303,
+  "rf_holdout_rmsle": 0.9015,
+  "selected_holdout_rmsle": 0.7631,
+  "selected_holdout_r2_log": 0.8157,
+  "selected_holdout_medae_t_ha": 0.6633,
+  "selected_holdout_rmsle_excl_karnataka_2020": 0.6486
+}
