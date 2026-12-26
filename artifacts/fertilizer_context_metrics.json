@@ -1,0 +1,15 @@
+{
+  "selected_model": "Tuned Ridge",
+  "best_params": {
+    "model__alpha": 10.0
+  },
+  "train_rows": 1782,
+  "holdout_rows": 415,
+  "ridge_cv_rmsle": 0.1047,
+  "rf_cv_rmsle": 0.1101,
+  "naive_holdout_rmsle": 0.0615,
+  "selected_holdout_rmsle": 0.0626,
+  "selected_holdout_r2_log": 0.9962,
+  "selected_holdout_medae_t_ha": 0.1439,
+  "train_mean_npk_ratio": "6.50:2.57:1.00"
+}
