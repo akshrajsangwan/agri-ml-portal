@@ -22,3 +22,5 @@ artifacts/**/*.pt
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
+
+Dockerfile

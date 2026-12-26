@@ -35,6 +35,11 @@ agri-ml-portal/
 │   ├── 03_yield_prediction.ipynb
 │   ├── 04_rainfall_analysis.ipynb
 │   └── 05_fertilizer_context.ipynb
+├── src/serving/
+│   ├── app.py               # FastAPI REST backend serving saved .joblib models
+│   └── schemas.py           # Pydantic request/response schemas
+├── tests/
+│   └── test_api.py          # Pytest suite for FastAPI endpoints
 ├── ui/
 │   └── streamlit_app.py     # Lightweight portal UI loading saved .joblib models
 └── requirements.txt
@@ -47,7 +52,16 @@ agri-ml-portal/
    ```
 2. Place the raw datasets listed in `data/raw/SOURCES.md` under `data/raw/`.
 3. Run the notebooks in order (`01` -> `05`) in VS Code or Jupyter to generate `data/processed/*.csv` and `artifacts/*.joblib`.
-4. Launch the Streamlit UI:
+4. Start the FastAPI backend (Swagger docs at `/docs` on port `8000`):
+   ```bash
+   uvicorn src.serving.app:app --reload
+   ```
+   Endpoints: `GET /health`, `POST /predict/crop`, `POST /predict/yield`, `POST /predict/rainfall`, `POST /advisory/fertilizer-balance`, `POST /predict/macro-yield`.
+5. Run API tests:
+   ```bash
+   pytest tests/test_api.py
+   ```
+6. Launch the Streamlit UI:
    ```bash
    streamlit run ui/streamlit_app.py
    ```
